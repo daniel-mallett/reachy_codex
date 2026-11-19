@@ -1,0 +1,96 @@
+[build-system]
+requires = ["setuptools>=77"]  # PEP 639 license expression
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reachy_codex"
+version = "0.3.0"
+description = "On-robot Codex voice and expressive motion for Reachy Mini Wireless"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.2,<3",
+    "numpy>=2.2",
+    "reachy-mini==1.14.0",
+    "websockets>=12,<16",
+]
+keywords = ["reachy-mini-app", "reachy-mini", "codex", "voice", "robot"]
+classifiers = [
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+
+[project.scripts]
+reachy-codex = "reachy_codex.main:main"
+
+[project.entry-points."reachy_mini_apps"]
+reachy_codex = "reachy_codex.main:ReachyCodex"  # Pollen's validator expects <package>.main
+
+[dependency-groups]
+dev = [
+    "certifi",            # scripts/sync_emotions.py
+    "pre-commit>=4.6,<5",
+    "pytest>=8,<10",
+    "ruff==0.16.9",       # keep in sync with .pre-commit-config.yaml
+    "ty>=0.0.84,<0.1",
+]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["reachy_codex*"]
+
+[tool.setuptools.package-data]
+reachy_codex = ["py.typed", "assets/*.json", "assets/LICENSE", "assets/*.md"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["build"]
+
+[tool.ruff.lint]
+select = [
+    "A",    # shadowed builtins
+    "B",    # bugbear
+    "C4",   # comprehensions
+    "E",    # pycodestyle errors
+    "F",    # pyflakes
+    "FURB", # modernisation
+    "G",    # logging format
+    "I",    # import order
+    "LOG",  # logging usage
+    "N",    # pep8 naming
+    "PERF", # performance anti-patterns
+    "PIE",  # misc lints
+    "RSE",  # raise statements
+    "RUF",  # ruff-specific
+    "SIM",  # simplify
+    "T10",  # leftover debugger calls
+    "TID",  # tidy imports
+    "UP",   # pyupgrade
+    "W",    # pycodestyle warnings
+]
+allowed-confusables = ["–", "…", "→", "×", "−"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["reachy_codex"]
+
+[tool.ty.environment]
+python = ".venv"
+python-version = "3.12"
+python-platform = "darwin"
+
+[tool.ty.src]
+include = ["reachy_codex", "tests", "scripts"]
+
+[tool.ty.terminal]
+error-on-warning = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

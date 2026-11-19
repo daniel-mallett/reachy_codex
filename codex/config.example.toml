@@ -1,0 +1,15 @@
+# On the robot: merge into ~/.codex/config.toml. Keep your existing sandbox/approval settings.
+[audio]
+microphone = "reachymini_audio_src"
+speaker = "reachymini_audio_sink"
+
+# Optional: enable only after the installed `codex cloud` CLI can use your environment.
+# Current published environments are not discoverable by the verified CLI version.
+# The Mac relay was removed; no replacement route is configured by this example.
+# [mcp_servers.cloud]
+# command = "/venvs/apps_venv/bin/python"
+# args = ["-m", "reachy_codex.cloud_tools"]
+# startup_timeout_sec = 30
+# tool_timeout_sec = 90
+# [mcp_servers.cloud.env]
+# REACHY_CLOUD_ENV = "your-cli-supported-environment"

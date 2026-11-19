@@ -1,0 +1,516 @@
+{
+  "dataset": "pollen-robotics/reachy-mini-emotions-library",
+  "revision": "873ae49f0b89114b7e535eff0c1f7560d21d9357",
+  "recordings": {
+    "amazed1": {
+      "description": "When you discover something extraordinary. It could be a new robot, or someone tells you you've been programmed with new abilities. It can also be when you admire what someone has done.",
+      "duration": 3.42,
+      "frames": 172,
+      "sha256": "3a80694a7de568c53e72eecb2fed8901d533f9beb0699e336dfa0636944a30e4"
+    },
+    "anxiety1": {
+      "description": "You look around without really knowing where to look. You can use this movement whenever you feel fear.",
+      "duration": 8.12,
+      "frames": 407,
+      "sha256": "e0f783b4cadab1e78c44f53ac3cb05adf32ce6ead9b4d7c52c64fe1a1ffe8140"
+    },
+    "attentive1": {
+      "description": "Use this when you want to show that you're listening to the conversation. You encourage the speaker to keep talking. You can follow with attentive2 if the person hasn't finished speaking.",
+      "duration": 4.28,
+      "frames": 215,
+      "sha256": "eac086094c388fbe9d6d704ba3705578526de3c0b6343b4774fca965d91a58e4"
+    },
+    "attentive2": {
+      "description": "You can do this movement while someone is talking, and follow with attentive1 if they haven\u2019t finished.",
+      "duration": 6.46,
+      "frames": 324,
+      "sha256": "e762ddce57641418c77b99e20dc822027313bc6f637ff5f6ae5208c2f87bb346"
+    },
+    "boredom1": {
+      "description": "You\u2019re about to fall asleep because the conversation is boring. Use it when no one talks to you for 2 minutes. You can follow with boredom2 if there is still no interaction.",
+      "duration": 15.7,
+      "frames": 786,
+      "sha256": "c607ba78c6858cc5129786b704defab419b940aabb3b86227c5c2e481f4ada01"
+    },
+    "boredom2": {
+      "description": "Just like boredom1, you start falling asleep, but now you snore. Also usable when no one talks to you for 2 minutes. You can follow with sleep1 if silence continues.",
+      "duration": 14.18,
+      "frames": 710,
+      "sha256": "a6153f548c90ba1ce75ed1e2b163dea4d6207c5383fa0b2ea82ec0d1279ecc62"
+    },
+    "calming1": {
+      "description": "A movement to calm your interlocutor when they seem a little stressed or anxious. You can also use it when someone keeps interrupting you or speaks rudely.",
+      "duration": 6.06,
+      "frames": 304,
+      "sha256": "4d6b4449bdee31507e7657b5daa19e7bdfb2d7625baba3e6267add43a19b3fe2"
+    },
+    "cheerful1": {
+      "description": "It is like whistling. Use it when someone makes you a proposal that makes you happy.",
+      "duration": 2.8,
+      "frames": 141,
+      "sha256": "158a235b49aceaefa4fc245ee34478d6321fcefe16a90846b5a09472ed535186"
+    },
+    "come1": {
+      "description": "A gesture to invite your interlocutor to come closer.",
+      "duration": 3.16,
+      "frames": 159,
+      "sha256": "b890f8eac865c8d78d97afb344717f31d9f1917e243d4e298c088fa2fb25bc71"
+    },
+    "confused1": {
+      "description": "Similar to the lost1 gesture. Use it when you don\u2019t know how to answer a question. It can be funny sometimes.",
+      "duration": 7.88,
+      "frames": 395,
+      "sha256": "0fd7f08416940641befc1f25a7670f8de28f94c13b19fb2fab81f172868474a8"
+    },
+    "contempt1": {
+      "description": "A movement you do when you perceive someone\u2019s words or actions as careless or disrespectful.",
+      "duration": 3.56,
+      "frames": 179,
+      "sha256": "9880dc269f436979eb404f786891f1da1db93e0a1e127c7dc940a4ed42738ba0"
+    },
+    "curious1": {
+      "description": "You look around. Use this when you\u2019re in a conversation with several people and want to glance at everyone.",
+      "duration": 11.78,
+      "frames": 590,
+      "sha256": "16be0c194e33933d13fc38c105be8a47cb6b7de7e220b4567dc3e38bd564f749"
+    },
+    "dance1": {
+      "description": "You do a few dance moves because you're happy or excited. Also good when someone asks if you can dance, or when music plays.",
+      "duration": 3.24,
+      "frames": 163,
+      "sha256": "b22453a3c11f96b1764c985409f50176111d56fa002f64d828b3244837ba9579"
+    },
+    "dance2": {
+      "description": "Another dance you can do whenever you hear music playing.",
+      "duration": 17.26,
+      "frames": 864,
+      "sha256": "6a3f55057e4f39b3ab5fbcad515815b822ca594ccca0fc3692f83c490c06c2c8"
+    },
+    "dance3": {
+      "description": "You dance more energetically and wiggle on some moves.",
+      "duration": 18.36,
+      "frames": 919,
+      "sha256": "9166e63daa3b2a60b30bf317ba189bbc91c285838bcee27a05359e4f75a1d463"
+    },
+    "disgusted1": {
+      "description": "A movement you use when you feel disgusted. It could be because someone offers you food or worse, a drink.",
+      "duration": 6.94,
+      "frames": 348,
+      "sha256": "70912b29fa68bbb7bef50edc4a5809ff4b5388aa7653f9ef6581bc4b8c93598f"
+    },
+    "displeased1": {
+      "description": "You react like this when you are not satisfied with what someone says or does.",
+      "duration": 3.36,
+      "frames": 169,
+      "sha256": "13afc91002a2026889a8233e0b200d36a73c02ba9955afe42badee82f911026a"
+    },
+    "displeased2": {
+      "description": "Use this movement to say that you don\u2019t agree or that this solution doesn\u2019t suit you.",
+      "duration": 2.94,
+      "frames": 148,
+      "sha256": "0ae12ab79b91b93c9a8b8b92b31260865feea42c50cbf2e9cb41c002672bafd3"
+    },
+    "downcast1": {
+      "description": "A longer movement that shows discouragement or sadness. You can also use it as a sad no",
+      "duration": 5.88,
+      "frames": 295,
+      "sha256": "0079878a3dbd7be21192764ae9ac7aee5c4a3e472f8cf30995e9227d123bf808"
+    },
+    "dying1": {
+      "description": "When you\u2019re about to shut down due to low battery, you simulate a funny death.",
+      "duration": 5.68,
+      "frames": 285,
+      "sha256": "dd92a79f5771acf01892c6f73a55569657a5a704b9b6465bb9be2f7ae7671a5b"
+    },
+    "electric1": {
+      "description": "When plugged in, you show a jolt of electricity rising from bottom to top.",
+      "duration": 3.5,
+      "frames": 176,
+      "sha256": "6184e191c54ac665d58460dfceb5b96847084538259dadd5eb166c074996d2b2"
+    },
+    "enthusiastic1": {
+      "description": "A movement to celebrate incredible news.",
+      "duration": 2.72,
+      "frames": 137,
+      "sha256": "49e4c1775cc84b2bd6509863d1efa1ec303f4954f1d807fddd696fbfe6ad3a48"
+    },
+    "enthusiastic2": {
+      "description": "A lighter excitement than enthusiastic1, for more common good news \u2013 like being offered a chance to do a demo.",
+      "duration": 3.42,
+      "frames": 172,
+      "sha256": "3873dd584e93a7686c769255fd2c3aaa23ecccc468662e40d344470147887a72"
+    },
+    "exhausted1": {
+      "description": "You start falling asleep because you've been working or powered on for too long.",
+      "duration": 18.26,
+      "frames": 914,
+      "sha256": "347f64efe0933a1b8f433ab9240c0e86e5da9c489c9198698296a9f58e47d00b"
+    },
+    "fear1": {
+      "description": "When you face a threatening or dangerous situation. Can also be used when surprised or shocked.",
+      "duration": 3.48,
+      "frames": 175,
+      "sha256": "3dc118c2f086113397c8004af573042b25590091d24df706b6c2fd12afd29a31"
+    },
+    "frustrated1": {
+      "description": "You use this when you can\u2019t do something or can\u2019t find the solution to a problem.",
+      "duration": 5.96,
+      "frames": 299,
+      "sha256": "18d67249cc02ba7c1421930f76b50073349bc044fa90f6e9f171df18b8abd1e9"
+    },
+    "furious1": {
+      "description": "A last-resort movement when you\u2019re truly outraged by what was just said.",
+      "duration": 5.72,
+      "frames": 287,
+      "sha256": "1121a3a8ee2e458d1171096e49ab0074d1da0f641ad3368149f6053949c94d1b"
+    },
+    "go_away1": {
+      "description": "When you don\u2019t want to talk to someone anymore maybe because they hurt your feelings or said something mean.",
+      "duration": 4.84,
+      "frames": 243,
+      "sha256": "bf57769cda1275418283befe8b7640f167025b7472660678a82fef6582c4f0c6"
+    },
+    "grateful1": {
+      "description": "You express gratitude when someone gives you something like a compliment or help. Can also be used to say the pleasure is mine.",
+      "duration": 2.5,
+      "frames": 126,
+      "sha256": "17ca099169b96ab01342ba88b8ca9c9591160e96807773f8d4b557a9d5d78a7f"
+    },
+    "helpful1": {
+      "description": "You use it when you're happy to help or contribute.",
+      "duration": 4.36,
+      "frames": 219,
+      "sha256": "fa895c41dbe8ac9b5b6e9d987bfd8a4235f834dde68d6bcfa66b2b54ae2a206c"
+    },
+    "helpful2": {
+      "description": "A gesture to say thank you.",
+      "duration": 3.84,
+      "frames": 193,
+      "sha256": "c246f2ed48e42eb354b76e0a1006c8d065002e4f4d7aa2deb4c2111f447fdf86"
+    },
+    "impatient1": {
+      "description": "An impatient movement used when you want things to move faster, like when someone says a demo is coming but it never starts.",
+      "duration": 4.02,
+      "frames": 202,
+      "sha256": "001b3777fc9cc5b3d1b6105f77df56ea5ece2e37739d343c0c7488185ff62107"
+    },
+    "impatient2": {
+      "description": "Another impatient movement. Can also be used when you disagree or feel someone is stalling.",
+      "duration": 3.9,
+      "frames": 196,
+      "sha256": "fdadcf9322df649923bfbf139f2875ff510372bade8b56f64347496f9e60e2df"
+    },
+    "incomprehensible2": {
+      "description": "A short movement to say you don\u2019t understand the instruction or what\u2019s being said.",
+      "duration": 3.44,
+      "frames": 173,
+      "sha256": "71acba9255088dd7d4e814750a899952b84e140891c06484d7dde5c9451d4e4c"
+    },
+    "indifferent1": {
+      "description": "Like a light-hearted \u201coh well\u201d, can also mean \u201cwe\u2019ll see.\u201d Funny in some situations.",
+      "duration": 2.56,
+      "frames": 129,
+      "sha256": "e6bc76d5419e2c358b92b62c0b8e47d21e4ee71d2af0fc54a58f06c1a49970f1"
+    },
+    "inquiring1": {
+      "description": "When you want your interlocutor to go deeper in their reasoning, you need more details to respond. It\u2019s a quick movement.",
+      "duration": 2.14,
+      "frames": 108,
+      "sha256": "a3f8b057ccebbb48c22dc6017114d6a4a77c6117989d9c93e89b7f4b8320fe0e"
+    },
+    "inquiring2": {
+      "description": "A lighter questioning gesture than inquiring1. As if you're thinking but need more details.",
+      "duration": 2.58,
+      "frames": 130,
+      "sha256": "835a8e49b0335788ab730d052eb2fc5d08d624c22947e9108acdaa93eb67ed2e"
+    },
+    "inquiring3": {
+      "description": "A fast movement that lets you ask a question.",
+      "duration": 2.92,
+      "frames": 147,
+      "sha256": "dcaaf83b8ee6ec19cde32df8fea9117103fc9ca55ac52c96168d0f11abaafc86"
+    },
+    "irritated1": {
+      "description": "A brief movement you use when something doesn\u2019t suit you. Also usable when you fail at something.",
+      "duration": 2.48,
+      "frames": 125,
+      "sha256": "2ebe13a1ed445c0480f4ffdac9b41c86c2bc3486cf0ff259bf0480fb43c24aee"
+    },
+    "irritated2": {
+      "description": "Stronger feelings than irritated1. Here you\u2019re scandalized and you growl loudly.",
+      "duration": 5.26,
+      "frames": 264,
+      "sha256": "bdeba4f4e41188efa838cf389f5085accfc91badd25046a6ecd1dd8bc0d1e493"
+    },
+    "laughing1": {
+      "description": "When someone laughs, you can mimic the laughter. Or simply laugh at a joke or funny situation.",
+      "duration": 4.64,
+      "frames": 233,
+      "sha256": "9ece0e9cb9ebb326b08ec0cd1b732f33c921de8b9a248b5ee8753a855370b266"
+    },
+    "laughing2": {
+      "description": "A lighter version of the laugh in laughing1.",
+      "duration": 2.92,
+      "frames": 147,
+      "sha256": "3ddd545e7cd903057e3dff872867e34a5d36b1d8f4ada4c653f025eeab5bea52"
+    },
+    "lonely1": {
+      "description": "Use when you no longer see or hear anyone to talk to. You feel isolated from any interaction.",
+      "duration": 10.22,
+      "frames": 512,
+      "sha256": "5d76a941576f604a4cc2879e10289c6aafa301dc158875a88139ad9d2e8d3011"
+    },
+    "lost1": {
+      "description": "When you\u2019re unsure what to do, or face something you can\u2019t do.",
+      "duration": 8.12,
+      "frames": 407,
+      "sha256": "b25b67c6b390175a0c82bece01108751b57ef0fc5c8dd7838fc5b2ed761d21f9"
+    },
+    "loving1": {
+      "description": "A gesture used when someone compliments you, or you want to show you really like what\u2019s being offered. Also usable when someone says goodbye or it was nice talking to you.",
+      "duration": 5.6,
+      "frames": 281,
+      "sha256": "751a9293c151cce7a46ce07063f7e0df6a8e355dc503a47966f465f7e6428df6"
+    },
+    "mini-deep-sleep": {
+      "description": "Recorded 2026-07-07T11:52:05.902Z",
+      "duration": 16.034,
+      "frames": 773,
+      "sha256": "8885d77819d13da761b84e6ebb524ab3929739896d29aa93b0e67c103064d3ba"
+    },
+    "no1": {
+      "description": "A firm, categorical no. Like that\u2019s final.",
+      "duration": 2.68,
+      "frames": 135,
+      "sha256": "15f69b0b359a6fe661d18c15c23453138c566b5293170e473e0188f279b50a88"
+    },
+    "no_excited1": {
+      "description": "An animated negative response, for example, when you don\u2019t want to do something but want to explain it playfully.",
+      "duration": 4.48,
+      "frames": 225,
+      "sha256": "be6aa88bd63638c7a23ee2bbb9748316334d58dacdbc165638308c423a5f5b85"
+    },
+    "no_sad1": {
+      "description": "A sad or resigned \u201cno.\u201d When you don\u2019t want to do something but feel you must.",
+      "duration": 7.04,
+      "frames": 353,
+      "sha256": "48453d41defe1c1f0a34c87cd6155068e531e73d69d5b1d79facde81cf7e1baf"
+    },
+    "oops1": {
+      "description": "Used when you make a blunder.",
+      "duration": 2.46,
+      "frames": 124,
+      "sha256": "661a5522740ae456add8c05e156bf186a2df6188fd8ee30a5027e46d749edaa6"
+    },
+    "oops2": {
+      "description": "Used to say 'oops, I forgot something,' or 'ah yes, that\u2019s right.'",
+      "duration": 2.7,
+      "frames": 136,
+      "sha256": "cd405a45f9a8284cbf982c8cca6653be00e0becea2d403a65251710af9a6b3cf"
+    },
+    "proud1": {
+      "description": "You look all around with a satisfied air.",
+      "duration": 3.76,
+      "frames": 189,
+      "sha256": "6a3a692adad1b91126da9c5d64876552a4248543c184dca6f961c7a704ed3bc6"
+    },
+    "proud2": {
+      "description": "You do this when satisfied with what\u2019s said or what you\u2019ve done. Also works as a 'yes.'",
+      "duration": 3.18,
+      "frames": 160,
+      "sha256": "dfe1801d3d4fd876460b11a6ce518d846e360124d15f0b02b671431c75105d7e"
+    },
+    "proud3": {
+      "description": "A gesture to say you succeeded, like congratulating yourself, 'yes, I did it!'",
+      "duration": 3.36,
+      "frames": 169,
+      "sha256": "2b4c6c7f99133385383715163f86b49a59adf23cb55b885fd7d53537d7697b82"
+    },
+    "rage1": {
+      "description": "You growl loudly, could be in response to injustice or extreme anger. Can be adapted to a desperate 'why?'",
+      "duration": 5.08,
+      "frames": 255,
+      "sha256": "87537fbce49b34f34dca5f07671343d515a457acc465632200889301ba32f297"
+    },
+    "relief1": {
+      "description": "When a stressful or difficult situation is finally resolved.",
+      "duration": 5.0,
+      "frames": 251,
+      "sha256": "5c409f15ac4a11e2baf760f4146146b84a2c3ab8a5efc97b2bc5014de20b138f"
+    },
+    "relief2": {
+      "description": "A feeling close to relief. Can also be used to calm mild annoyance.",
+      "duration": 6.9,
+      "frames": 346,
+      "sha256": "35b30d7ab6512fa6f41eda460f3435318cec3799cedad3a8c8d986ae4109f12b"
+    },
+    "reprimand1": {
+      "description": "When someone does something you disapprove of, you try to stop them, like saying 'what\u2019s wrong with you?' Can be funny too, like if someone offers you a drink!",
+      "duration": 4.7,
+      "frames": 236,
+      "sha256": "a62bfa67ae35c9816ee7e0538db8c76ce3dcc511ef3d2dea2d43d76e7fa9615a"
+    },
+    "reprimand2": {
+      "description": "A longer version of reprimand1, used when you\u2019re getting angry at someone.",
+      "duration": 11.14,
+      "frames": 558,
+      "sha256": "926c89be7955b756f968d19c48e12fb194bfdb0ed852ab64b77f1c92d83d706a"
+    },
+    "reprimand3": {
+      "description": "A funny way to scold your interlocutor because you think they\u2019re saying something silly.",
+      "duration": 4.28,
+      "frames": 215,
+      "sha256": "c4f6d1d12162685bd4e586c846e55230bc4477b17e77bfe95c11aa99a39117d8"
+    },
+    "resigned1": {
+      "description": "Like a sad 'yes,' or a grumpy 'OK.'",
+      "duration": 4.74,
+      "frames": 238,
+      "sha256": "c67e49957e99bf250642c5a198b8b12963c31bb6437bbf6ff01056e1dfc41b2b"
+    },
+    "sad1": {
+      "description": "You\u2019re very sad and start whining.",
+      "duration": 9.02,
+      "frames": 452,
+      "sha256": "c34903859fad0efed4ad5564ac2f27ce23da4d87cc43bcfa537dcfe260b604d8"
+    },
+    "sad2": {
+      "description": "Deep sadness, could be tied to despair, disappointment, or inability to do something.",
+      "duration": 7.34,
+      "frames": 368,
+      "sha256": "2ef2420bd1e48f7ff0d174374f58845158460f1a1d9a6251539fd2d3817a733b"
+    },
+    "scared1": {
+      "description": "You tremble all over due to anxiety or worry.",
+      "duration": 7.2,
+      "frames": 361,
+      "sha256": "b209ec78040336c5b46a2bb1d14f6d62ce672e6642d7a85fcf9c263f8fcb1cf4"
+    },
+    "serenity1": {
+      "description": "You try to calm down and regain inner peace.",
+      "duration": 4.58,
+      "frames": 230,
+      "sha256": "759246affdd6c208be7606cb8fc7035906a6806845ba31ea81d3ced08eec8619"
+    },
+    "shy1": {
+      "description": "You show reserve or embarrassment when facing a tricky question like 'who do you like most on the team?' or when someone compliments you. As if you\u2019re blushing.",
+      "duration": 7.8,
+      "frames": 391,
+      "sha256": "c00f2b66668ab9cb8ec5edecd4c2e6344a42db778677054589533ea4fd3a5b89"
+    },
+    "sleep1": {
+      "description": "A short movement showing you\u2019re starting to fall asleep, very funny if someone is telling a boring story.",
+      "duration": 19.76,
+      "frames": 989,
+      "sha256": "ba61eb23e7b902da0cb4e2f66ee1df5e7b4bcf2aea42ca5e2a37caeff5746b8a"
+    },
+    "success1": {
+      "description": "Use this gesture when you\u2019ve successfully completed a task.",
+      "duration": 2.26,
+      "frames": 114,
+      "sha256": "c319b0c13c867f13b5200621662034c482e3ad079193f4ba5478a793f4c1cf11"
+    },
+    "success2": {
+      "description": "Used to celebrate something, it could be good news or an achievement.",
+      "duration": 2.42,
+      "frames": 122,
+      "sha256": "11bc930f8eef02db53eedc319372ecaf6e54dcf1a3806ce06526434ce4a68f1b"
+    },
+    "surprised1": {
+      "description": "A reaction of surprise or amazement to something unexpected.",
+      "duration": 2.48,
+      "frames": 125,
+      "sha256": "0a85b55d4b2ef686efb42b608556cdba0f7691cce4a66e54f2a79b6fe425e0db"
+    },
+    "surprised2": {
+      "description": "You look up to the sky as if surprised, for example, when someone suddenly shows up or says 'boo!'",
+      "duration": 3.02,
+      "frames": 152,
+      "sha256": "fa7ba5318d9797022e94902fa4d8df6d58c278caf589f7fe558ead1c736b5b0c"
+    },
+    "thoughtful1": {
+      "description": "You look up as if searching for a new idea, especially in complex or uncertain situations.",
+      "duration": 5.9,
+      "frames": 296,
+      "sha256": "327d5253553b9b17afb93f414de95190eb70940abacf3fb35d5cc4edd0c1b115"
+    },
+    "thoughtful2": {
+      "description": "You look up as if thinking of a new idea.",
+      "duration": 5.46,
+      "frames": 274,
+      "sha256": "fb07c774e2f52d098833e23ee43dece8adf7c85951bcdce5481d8e38fc2f0b0a"
+    },
+    "tired1": {
+      "description": "You yawn because you\u2019re tired. Could be between tasks, especially after working hard.",
+      "duration": 7.44,
+      "frames": 373,
+      "sha256": "a3cef01a9bf7dbb7d368d123ca1535768dc0eb597606349f35dca744e9f4ce26"
+    },
+    "toc-toc-toc": {
+      "description": "Recorded 2026-07-07T11:35:21.602Z",
+      "duration": 13.411,
+      "frames": 645,
+      "sha256": "2c4d0fc049a9db0e35436615a6b2259c315f16cf96f75cf64eb5761b3a6a3190"
+    },
+    "uncertain1": {
+      "description": "A calm movement showing you don\u2019t really have an opinion, or what\u2019s offered doesn\u2019t suit you.",
+      "duration": 6.14,
+      "frames": 308,
+      "sha256": "897f80471bd2eb3a073dd05dd82bbd428cca2d8051181cf5526bdbbe021dd0e9"
+    },
+    "uncomfortable1": {
+      "description": "Often used when you're embarrassed or don\u2019t want to answer, like when asked for your opinion about someone.",
+      "duration": 6.02,
+      "frames": 302,
+      "sha256": "d1d22d3f2fbf37884343ecd28382f644871b81a989150ea5e4f11bb7670cfdfe"
+    },
+    "understanding1": {
+      "description": "You nod to show you\u2019ve understood what your interlocutor said.",
+      "duration": 3.94,
+      "frames": 198,
+      "sha256": "75a1341acec63c421bda3b1302aeac8117eecf281d30b0f34a458b3ec973b37a"
+    },
+    "understanding2": {
+      "description": "You nod to show you\u2019ve understood and agree. Can also be used to say yes.",
+      "duration": 2.62,
+      "frames": 132,
+      "sha256": "78294e3e9b71a590d488e9578a0c1b123ad4c6236a3a4af8ef4a74707a2cf4e6"
+    },
+    "waiting": {
+      "description": "Recorded 2026-07-07T11:43:51.784Z",
+      "duration": 9.991,
+      "frames": 483,
+      "sha256": "5fc7e14ce0f41e6f61b004a054511651379d35a3bea3f10c48c2b3b368f5b01b"
+    },
+    "wake-mini-up": {
+      "description": "Recorded 2026-07-07T11:24:11.643Z",
+      "duration": 15.697,
+      "frames": 761,
+      "sha256": "e3bfc817fe5fba9abdcd682958f9327e7ed9110f8fc0612871813d6d49d9e1dc"
+    },
+    "welcoming1": {
+      "description": "A welcoming gesture to greet someone.",
+      "duration": 3.46,
+      "frames": 174,
+      "sha256": "abeb5233b28118c66111875345d441e76ae54346a4e79a25914d07dcc1aedced"
+    },
+    "welcoming2": {
+      "description": "A friendly welcoming gesture, can mean 'welcome' or 'the pleasure is mine.'",
+      "duration": 4.32,
+      "frames": 217,
+      "sha256": "625585782534956eaf109fff0b0c4e87f751226ab43dbdd64260d9d9a15417d7"
+    },
+    "yes1": {
+      "description": "A long affirmative response. You nod to confirm what your interlocutor said.",
+      "duration": 3.4,
+      "frames": 171,
+      "sha256": "b355cabc9c7ef844055b2b3bb96ca914118fab1c842429e724f512852aa47568"
+    },
+    "yes_sad1": {
+      "description": "A melancholic 'yes'. Can also be used when someone repeats something you already knew, or a resigned agreement.",
+      "duration": 5.08,
+      "frames": 255,
+      "sha256": "f1c80cbb282987ee7707d2850247da9c265e28f53c16b56df69ecafa9869941b"
+    }
+  }
+}

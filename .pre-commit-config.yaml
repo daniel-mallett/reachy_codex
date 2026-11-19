@@ -1,0 +1,43 @@
+# One-time setup: `uv run pre-commit install`
+# Every commit then runs: ruff (lint + format), ty (types), pytest, and lock/file sanity checks.
+# Run everything by hand with: `uv run pre-commit run --all-files`
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-toml
+      - id: check-yaml
+      - id: check-added-large-files
+        args: [--maxkb=2048]
+      - id: end-of-file-fixer
+        exclude: ^reachy_codex/assets/   # pinned upstream recordings are byte-exact (sha256 checked)
+      - id: trailing-whitespace
+        exclude: ^reachy_codex/assets/
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.16.9  # keep in sync with the ruff pin in pyproject.toml
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+      - id: ruff-format
+
+  - repo: local
+    hooks:
+      - id: uv-lock-check
+        name: uv.lock is in sync with pyproject.toml
+        entry: uv lock --check
+        language: system
+        files: ^(pyproject\.toml|uv\.lock)$
+        pass_filenames: false
+      - id: ty
+        name: ty type check
+        entry: uv run --frozen ty check
+        language: system
+        types_or: [python, toml]
+        pass_filenames: false
+      - id: pytest
+        name: pytest
+        entry: uv run --frozen pytest -q
+        language: system
+        types_or: [python, toml, json]
+        pass_filenames: false
